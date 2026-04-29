@@ -1,0 +1,61 @@
+{
+    "accuracy": 1.0,
+    "labels": [
+        "negative",
+        "neutral",
+        "positive"
+    ],
+    "classification_report": {
+        "negative": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 24.0
+        },
+        "neutral": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 24.0
+        },
+        "positive": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 24.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 72.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 72.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            24,
+            0,
+            0
+        ],
+        [
+            0,
+            24,
+            0
+        ],
+        [
+            0,
+            0,
+            24
+        ]
+    ],
+    "training_rows": 288,
+    "testing_rows": 72,
+    "dataset_path": "C:\\Projects\\Machine Learning\\Social-Media-Sentiment-Analysis-Dashboard\\backend\\data\\social_media_comments.csv"
+}
